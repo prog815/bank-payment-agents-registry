@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /data/
+
+Host: https://prog815.github.io
+Sitemap: https://prog815.github.io/bank-payment-agents-registry/sitemap.xml
